@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the page responsive on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in the browser tab -->
+    <title>Contact Us | Snow Trails</title>
+
+    <!-- Links to the external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation menu -->
+    <nav class="site-nav">
+        <ul>
+            <!-- Link to Home page -->
+            <li><a href="index.html">Home</a></li>
+            <!-- Link to Home page -->
+            <li><a href="about.html">About our founder</a></li>
+            <!-- Link to Contact page -->
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main page heading -->
+    <header>
+
+        <h1>Contact Snow Trails Travel Agency</h1>
+
+    </header>
+
+    <!-- Main page content -->
+    <main class="content-card">
+
+        <!-- Contact form starts here -->
+        <form id="contactForm">
+
+            <!-- User enters their name -->
+            <label for="name">Name</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                minlength="2"
+                maxlength="50">
+
+            <br>
+
+            <!-- User enters an email address -->
+            <label for="email">Email</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required>
+
+            <br>
+
+            <!-- User enters a phone number -->
+            <label for="phone">Phone Number</label>
+
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="0123456789"
+                required
+                pattern="[0-9]{10}">
+
+            <br>
+
+            <!-- User enters their message -->
+            <label for="message">Message</label>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                minlength="10"
+                required></textarea>
+
+            <br>
+
+            <!-- Submit button -->
+            <input type="submit" value="Submit">
+
+        </form>
+
+    </main>
+
+    <!-- Footer section -->
+    <footer>
+
+        <p>
+
+            For more information, please visit our
+
+            <a href="https://WinterResorts.com">
+                WinterResorts.com ski resort guide
+            </a>
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript validation -->
+    <script>
+
+        /*
+            Runs when the user clicks Submit.
+            Checks that the phone number contains
+            exactly 10 digits.
+        */
+
+        document.getElementById("contactForm").addEventListener("submit", function(event)
+        {
+            let phone = document.getElementById("phone").value;
+
+            if (!/^\d{10}$/.test(phone))
+            {
+                alert("Phone number must contain exactly 10 digits.");
+
+                /* Stops the form from submitting */
+                event.preventDefault();
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- RESPONSIVE DESIGN (Task 2): Enables your CSS @media queries to scale layouts properly across devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Our Founder | Snow Trails</title>
+    <!-- STYLESHEET LINK: Shares the exact same style.css rules as your home page -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="about-page">
+    <!-- FLEXBOX & HOVER EFFECTS (Task 1): Uses Flexbox to align links horizontally on desktop/tablet and stacks them vertically on mobile (< 600px) -->
+    <nav class="site-nav" aria-label="Main Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About our founder</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <header id="welcome">
+        <!-- CSS ANIMATION (Task 1): Uses the 2-second fadeIn animation defined in style.css -->
+        <h1>Our Founder Lucas Snow</h1>
+    </header>
+
+    <main>
+        <!-- FLEXBOX CONTAINER (Task 1): Organizes both images and paragraphs in a centered vertical flex column with a 20px gap -->
+        <article class="content-card">
+            <!-- IMAGE HOVER & PERFORMANCE: Scales up slightly on hover; fetchpriority="high" loads this top image immediately -->
+            <img src="lucassnow.jpg" alt="Lucas Snow skiing down a sunny mountain slope overlooking a snowy valley and lake" width="800" height="533" fetchpriority="high">
+
+            <!-- RESPONSIVE TEXT (Task 2): Adjusts font size based on your CSS media queries -->
+            <p>Lucas Snow, our founder, is a snow sports enthusiast who created our company: Snow Trails Travel Agency.</p>
+
+            <p>
+                His vision was to create a website that allowed other people to share his love
+                for winter sports, for example <strong>snowboarding</strong> and <strong>skiing</strong>.
+            </p>
+
+            <!-- IMAGE HOVER & LAZY LOADING: Also gets the CSS hover zoom effect; loading="lazy" waits to load until the user scrolls down -->
+            <img src="tours.jpg" alt="Four winter sports enthusiasts walking together in the snow carrying skis and snowboards" width="800" height="533" loading="lazy">
+        </article>
+    </main>
+
+    <footer>
+        <!-- LINK HOVER (Task 1): Uses the footer a:hover rule in style.css -->
+        <p>For more information, please visit our
+            <a href="https://WinterResorts.com">WinterResorts.com ski resort guide</a>.
+        </p>
+    </footer>
+</body>
+</html>

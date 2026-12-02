@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- RESPONSIVE DESIGN (Task 2): Essential for CSS @media queries to detect mobile, tablet, and desktop screen widths -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snow Trails Travel Agency</title>
+    <!-- STYLESHEET LINK: Connects this page to your updated style.css file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="home-page">
+    <!-- FLEXBOX & HOVER EFFECTS (Task 1): .site-nav styles the blue bar; the <ul> inside uses display: flex, and the <a> links have a yellow hover transition -->
+    <nav class="site-nav" aria-label="Main Navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About our founder</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <header id="welcome">
+        <!-- CSS ANIMATION (Task 1): This <h1> triggers your @keyframes fadeIn animation when the page loads, and resizes across your 3 @media breakpoints -->
+        <h1>All About Snow Trails Travel Agency</h1>
+    </header>
+
+    <main>
+        <!-- FLEXBOX CONTAINER (Task 1): .content-card uses display: flex and flex-direction: column to stack the image and paragraphs evenly -->
+        <article class="content-card">
+            <!-- IMAGE HOVER & PERFORMANCE: CSS applies a smooth scale(1.03) zoom on hover; width/height prevent layout shift -->
+            <img src="resort.jpg" alt="A snowy mountain resort with ski slopes under a bright winter sky" width="800" height="533" fetchpriority="high">
+
+            <!-- RESPONSIVE TEXT (Task 2): Font size automatically adjusts for mobile (16px), tablet (17px), and desktop (18px) -->
+            <p>Look no further because we have the best winter travel destinations for you!</p>
+
+            <p>
+                At Snow Trails Travel Agency we specialise in resorts located in the
+                <strong>Swiss Alps</strong> and in the <strong>French Alps</strong>.
+                A variety of different activities are available at these resorts as well.
+            </p>
+        </article>
+    </main>
+
+    <footer>
+        <!-- LINK HOVER (Task 1): The <a> tag inside footer changes to darkblue on hover -->
+        <p>For more information, please visit our
+            <a href="https://www.winterresorts.com">WinterResorts.com ski resort guide </a>.
+        </p>
+    </footer>
+</body>
+</html>
